@@ -1,0 +1,4 @@
+"marker","deaths_among_imputed","deaths_among_observed","fisher_p_marker_vs_death","fisher_p_value_vs_death"
+"platelets imputed",0.4,0.313868613138686,0.378491655638163,NA
+"CPK imputed",0.361702127659574,0.313492063492063,0.502014048273631,NA
+"creatinine imputed",0.421052631578947,0.314285714285714,0.323716487976733,1.32306633854622e-05

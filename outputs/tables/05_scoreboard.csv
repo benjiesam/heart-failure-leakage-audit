@@ -1,0 +1,8 @@
+"setup","metric","estimate","lo","hi","leak"
+"Follow-up time alone","CV AUC",0.831107861247947,0.824982681650246,0.83384582820197,"follow-up time"
+"11 clinical variables + follow-up time","CV AUC",0.866583538587849,0.85561755952381,0.875175749178982,"follow-up time"
+"Creatinine + EF, as supplied","CV AUC",0.754347290640394,0.748698558087028,0.758061371100164,"creatinine imputation"
+"11 clinical variables, as supplied","CV AUC",0.768216338259442,0.754153838259442,0.779470699917898,"creatinine imputation"
+"Creatinine + EF, imputation blinded","CV AUC",0.742625718390805,0.736916307471264,0.746778145525452,"none"
+"11 clinical variables, imputation blinded","CV AUC",0.763473932676519,0.749046849343186,0.775273245073892,"none"
+"Cox model, multiple imputation","Harrell's C, optimism-corrected",0.710203826870033,0.702010430246756,0.716861482887272,"none"

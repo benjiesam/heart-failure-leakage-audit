@@ -1,0 +1,9 @@
+"quantity","value"
+"deaths recorded",96
+"censored ('survived')",203
+"censored before day 90",43
+"KM survival at 90 days",0.762679534059371
+"KM survival at 180 days",0.654292675183623
+"KM survival at 285 days",0.575704712901568
+"expected unseen deaths among censored",30.8642908424314
+"reverse-KM median follow-up (days)",186

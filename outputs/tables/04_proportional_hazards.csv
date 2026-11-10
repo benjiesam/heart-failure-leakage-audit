@@ -1,0 +1,13 @@
+"term","label","median_p","share_p_below_0.05"
+"age10","Age, per 10 years",0.701062402610986,0
+"ef5","Ejection fraction, per 5 points",0.0299525692369847,1
+"log2_cr","Serum creatinine, per doubling",0.165802538712408,0
+"na5","Serum sodium, per 5 mEq/L",0.7160124473704,0
+"anaemia","Anaemia",0.972956878169521,0
+"hbp","High blood pressure",0.914156825627247,0
+"log2_cpk","CPK, per doubling",0.044750719094754,0.6
+"plt100","Platelets, per 100,000/mL",0.81191481873888,0
+"male","Male sex",0.599422227443644,0
+"smoking","Smoking",0.337370475195665,0
+"diabetes","Diabetes",0.728622582174438,0
+"GLOBAL","Global test",0.12512776817721,0.025

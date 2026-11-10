@@ -1,0 +1,5 @@
+"variable","value","n","survived","died","matches"
+"platelets",263358.03,25,15,10,"mean of the other 274 values = 263358.0292"
+"creatinine_phosphokinase",582,47,30,17,"column mean = 581.84"
+"serum_creatinine",1.18,11,11,0,"mean of observed values in survivors = 1.1852"
+"serum_creatinine",1.83,8,0,8,"mean of observed values in non-survivors = 1.8364"
