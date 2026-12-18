@@ -168,3 +168,7 @@ Figure colours were checked for colour-vision-deficiency separation. Every figur
 ## Licence
 
 Code is MIT (see `LICENSE`). The data file is CC BY 4.0 and is redistributed under that licence with the attribution above.
+
+## AI use
+
+I used AI coding tools (Claude, by Anthropic) to write much of the R code and this README, and I checked each result against the data myself.
